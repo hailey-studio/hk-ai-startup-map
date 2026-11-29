@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hong Kong AI Startup Map</title>
+<meta name="description" content="A sourced directory of Hong Kong AI startups for job seekers and recruiters. Filter by sector and hiring status.">
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --card: #ffffff;
+    --ink: #111111;
+    --muted: #5f5f5a;
+    --line: #dddcd5;
+    --accent: #d6331f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 ui-sans-serif, -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+  header { padding: 56px 0 28px; border-bottom: 2px solid var(--ink); }
+  h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1; letter-spacing: -0.03em; margin: 0 0 16px; font-weight: 800; }
+  h1 .dot { color: var(--accent); }
+  .lede { max-width: 640px; color: var(--muted); font-size: 17px; margin: 0; }
+  .stats { display: flex; gap: 28px; margin-top: 24px; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 28px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 13px; color: var(--muted); }
+
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 16px 0 12px; border-bottom: 1px solid var(--line); }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .search {
+    flex: 1 1 260px; min-width: 0; padding: 10px 12px; border: 1.5px solid var(--ink); background: var(--card);
+    font: inherit; border-radius: 0; outline: none;
+  }
+  .search:focus { box-shadow: 3px 3px 0 var(--ink); }
+  .toggle {
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1.5px solid var(--ink);
+    background: var(--card); cursor: pointer; font: inherit; font-weight: 600; user-select: none;
+  }
+  .toggle[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .toggle .pip { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .toggle[aria-pressed="true"] .pip { background: #fff; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+  .chip {
+    border: 1px solid var(--line); background: var(--card); padding: 5px 10px; font: inherit; font-size: 13px;
+    cursor: pointer; color: var(--ink);
+  }
+  .chip:hover { border-color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .chip .n { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .chip[aria-pressed="true"] .n { color: #bbb; }
+  .count { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .count button { background: none; border: 0; padding: 0; font: inherit; color: var(--ink); text-decoration: underline; cursor: pointer; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; padding: 24px 0 48px; }
+  .card { background: var(--card); border: 1px solid var(--line); padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card:hover { border-color: var(--ink); }
+  .top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+  .card h2 { font-size: 19px; line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
+  .card h2 a { text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .badge { flex: none; font-size: 12px; font-weight: 700; color: var(--accent); border: 1.5px solid var(--accent); padding: 1px 7px; white-space: nowrap; }
+  .desc { margin: 0; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 12px; color: var(--muted); border: 1px solid var(--line); padding: 1px 7px; }
+  dl { margin: 0; display: grid; grid-template-columns: 74px 1fr; gap: 4px 10px; font-size: 13.5px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .src { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .src a { color: var(--muted); }
+  .src a:hover { color: var(--ink); }
+  .na { color: var(--muted); }
+  .links { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
+  .btn { font-size: 13px; font-weight: 600; text-decoration: none; padding: 6px 12px; border: 1.5px solid var(--ink); }
+  .btn:hover { background: var(--ink); color: #fff; }
+  .btn.primary { background: var(--ink); color: #fff; }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+  .empty { padding: 60px 0; text-align: center; color: var(--muted); grid-column: 1 / -1; }
+
+  .about { border-top: 2px solid var(--ink); padding: 28px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; font-size: 14px; color: var(--muted); }
+  .about h3 { color: var(--ink); font-size: 14px; margin: 0 0 6px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .about p { margin: 0; }
+  footer { border-top: 1px solid var(--line); padding: 18px 0 40px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  footer a { color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Hong Kong AI<br>Startup Map<span class="dot">.</span></h1>
+    <p class="lede">A directory of AI startups based in Hong Kong, for people who want to join one and for recruiters who want to know who is building what. Every funding figure links to its source.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="row">
+      <input class="search" id="q" type="search" placeholder="Search by name or what they build" aria-label="Search companies">
+      <button class="toggle" id="hiring" aria-pressed="false"><span class="pip"></span>Hiring now</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by sector"></div>
+    <div class="count" id="count" aria-live="polite"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+
+  <section class="about">
+    <div>
+      <h3>What counts</h3>
+      <p>Private companies headquartered in Hong Kong, or founded here with a team still here, where AI is central to the product. Listed, acquired and closed companies are left out.</p>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <p>Each company was checked against its own website and public news. Funding and founding year appear only when a dated source was found, and each one links to that source. Anything without a source is left blank.</p>
+    </div>
+    <div>
+      <h3>Hiring status</h3>
+      <p>"Hiring now" means at least one open role was listed on the company's careers page on the date shown in the footer. Always confirm on the company's own page before applying.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Last updated __UPDATED__</span>
+  <span>Spotted an error? Email <a href="mailto:hailey.qiu@connect.hku.hk">hailey.qiu@connect.hku.hk</a></span>
+</footer>
+
+<script>
+const DATA = /*DATA*/[];
+const SECTORS = /*SECTORS*/[];
+
+const $ = (id) => document.getElementById(id);
+const state = { q: "", hiring: false, sectors: new Set() };
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function fmtDate(d) {
+  if (!d) return "";
+  const [y, m] = String(d).split("-");
+  return m ? `${MONTHS[+m - 1]} ${y}` : y;
+}
+function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } }
+
+function card(c) {
+  const f = c.funding;
+  const funding = f
+    ? `${esc(f.text)} <span class="src">(<a href="${esc(f.source_url)}" target="_blank" rel="noopener">${esc(host(f.source_url))}, ${esc(fmtDate(f.source_date))}</a>)</span>`
+    : `<span class="na">No public source found</span>`;
+  const founded = c.founded
+    ? `${c.founded} <span class="src">(<a href="${esc(c.founded_source.url)}" target="_blank" rel="noopener">source</a>)</span>`
+    : `<span class="na">Not stated</span>`;
+  return `<article class="card">
+    <div class="top">
+      <h2><a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.name)}</a></h2>
+      ${c.hiring === true ? '<span class="badge">Hiring</span>' : ""}
+    </div>
+    <p class="desc">${esc(c.description)}</p>
+    <div class="tags">${c.sectors.map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</div>
+    <dl><dt>Founded</dt><dd>${founded}</dd><dt>Funding</dt><dd>${funding}</dd></dl>
+    <div class="links">
+      ${c.careers_url ? `<a class="btn primary" href="${esc(c.careers_url)}" target="_blank" rel="noopener">Careers</a>` : ""}
+      <a class="btn" href="${esc(c.website)}" target="_blank" rel="noopener">Website</a>
+    </div>
+  </article>`;
+}
+
+function matches(c) {
+  if (state.hiring && c.hiring !== true) return false;
+  if (state.sectors.size && !c.sectors.some((s) => state.sectors.has(s))) return false;
+  if (state.q) {
+    const hay = (c.name + " " + c.description + " " + c.sectors.join(" ")).toLowerCase();
+    if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function render() {
+  const list = DATA.filter(matches);
+  $("grid").innerHTML = list.length ? list.map(card).join("") : '<p class="empty">No companies match these filters.</p>';
+  const filtered = state.q || state.hiring || state.sectors.size;
+  $("count").innerHTML = `Showing ${list.length} of ${DATA.length} companies` + (filtered ? ` · <button id="reset">Clear filters</button>` : "");
+  if (filtered) $("reset").onclick = reset;
+}
+
+function reset() {
+  state.q = ""; state.hiring = false; state.sectors.clear();
+  $("q").value = ""; $("hiring").setAttribute("aria-pressed", "false");
+  document.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", "false"));
+  render();
+}
+
+function init() {
+  const counts = {};
+  DATA.forEach((c) => c.sectors.forEach((s) => (counts[s] = (counts[s] || 0) + 1)));
+  $("chips").innerHTML = SECTORS.filter((s) => counts[s])
+    .map((s) => `<button class="chip" aria-pressed="false" data-s="${esc(s)}">${esc(s)}<span class="n">${counts[s]}</span></button>`).join("");
+  $("chips").onclick = (e) => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    const s = b.dataset.s, on = !state.sectors.has(s);
+    on ? state.sectors.add(s) : state.sectors.delete(s);
+    b.setAttribute("aria-pressed", String(on)); render();
+  };
+  $("hiring").onclick = () => {
+    state.hiring = !state.hiring; $("hiring").setAttribute("aria-pressed", String(state.hiring)); render();
+  };
+  $("q").oninput = (e) => { state.q = e.target.value.trim().toLowerCase(); render(); };
+
+  const hiring = DATA.filter((c) => c.hiring === true).length;
+  const funded = DATA.filter((c) => c.funding).length;
+  $("stats").innerHTML = [[DATA.length, "companies"], [hiring, "hiring now"], [Object.keys(counts).length, "sectors"], [funded, "with sourced funding"]]
+    .map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+  render();
+}
+init();
+</script>
+</body>
+</html>
