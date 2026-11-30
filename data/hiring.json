@@ -201,18 +201,37 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "FundPark": {
    "mode": "page",
    "url": "https://hire-r1.mokahr.com/social-recruitment/fundpark/100000441#/jobs",
    "hiring": true,
    "confirmed": "2026-11-30",
-   "baseline_pending": true,
    "render": true,
    "checked": "2026-11-30",
-   "status": "unreachable",
-   "fail_count": 1
+   "status": "ok",
+   "fail_count": 0,
+   "roles": [
+    "Internship",
+    "Head of Lifecycle Management",
+    "负责建立覆盖需求、规格、开发、测试、发布、生产监控与复盘的质量工程体系，使质量成为“全生命周期可预防、可验证、可度量”的能力。",
+    "计算机、软件工程、信息系统或相关理工科优先；有扎实质量工程／测试开发经历者，专业不限。",
+    "无硬性证书要求。加分项：测试开发、性能工程、DevSecOps 相关培训认证；AI Agent／LLM 应用开发相关学习成果。",
+    "Head of Partnership (Based in SZ)",
+    "Senior Manager/ Manager, Brand and Content",
+    "Manager, Business Management (Base in Shenzhen)",
+    "Data Architect​ (Base in Shenzhen)",
+    "Head of Data Analytics​",
+    "Lead, hire, and develop a team of analysts and BI specialists​",
+    "AI Solution Architect",
+    "Chief Credit Officer",
+    "Head of Brand and Content",
+    "Senior Software Engineer / System Architect (Python/Django)",
+    "Head of Data Governance"
+   ],
+   "roles_since": "2026-11-30",
+   "how": "browser"
   },
   "Great Bay Bio": {
    "mode": "page",
@@ -224,7 +243,7 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "Hong Kong Univisual Intelligent Technology (HKUIT)": {
    "mode": "page",
@@ -271,10 +290,12 @@
    "confirmed": "2026-11-30",
    "checked": "2026-11-30",
    "fail_count": 0,
-   "roles": [],
+   "roles": [
+    "Product Marketing Manager (Hong Kong or Remote)"
+   ],
    "roles_since": "2026-11-30",
-   "status": "needs_review",
-   "how": "curl"
+   "status": "ok",
+   "how": "browser"
   },
   "Inference Research": {
    "mode": "page",
@@ -286,7 +307,7 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "Kodifly": {
    "mode": "api",
@@ -344,8 +365,20 @@
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
-   "status": "ok",
-   "how": "curl"
+   "status": "needs_review",
+   "how": "browser",
+   "pending_roles": [
+    "AI Researcher",
+    "Frontend Developer (Hong Kong/ Malaysia)",
+    "Backend Developer (Hong Kong/ Malaysia)",
+    "UI / UX Designer",
+    "Project Executive",
+    "Junior Software Developer (STEM Internship)",
+    "Internship/ Co-Op Program",
+    "Junior AI Developer (STEM Internship)",
+    "Generative AI Developer",
+    "Gen AI Developer (LLM)"
+   ]
   },
   "PipeScan AI": {
    "mode": "page",
@@ -357,7 +390,7 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "Pubrio": {
    "mode": "page",
@@ -368,8 +401,11 @@
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
-   "status": "ok",
-   "how": "curl"
+   "status": "needs_review",
+   "how": "browser",
+   "pending_roles": [
+    "Developer Guides"
+   ]
   },
   "Qupital": {
    "mode": "page",
@@ -423,7 +459,7 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "SOTA Robotics": {
    "mode": "page",
@@ -434,8 +470,11 @@
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
-   "status": "ok",
-   "how": "curl"
+   "status": "needs_review",
+   "how": "browser",
+   "pending_roles": [
+    "Director, Technical and Business Development"
+   ]
   },
   "Syngular Technology": {
    "mode": "page",
@@ -444,10 +483,14 @@
    "confirmed": "2026-11-30",
    "checked": "2026-11-30",
    "fail_count": 0,
-   "roles": [],
+   "roles": [
+    "AI Engineer",
+    "Full Stack Backend Engineer",
+    "Unity Frontend Engineer"
+   ],
    "roles_since": "2026-11-30",
-   "status": "needs_review",
-   "how": "curl"
+   "status": "ok",
+   "how": "browser"
   },
   "Turtle Learn": {
    "mode": "page",
@@ -475,7 +518,7 @@
    "roles": [],
    "roles_since": "2026-11-30",
    "status": "ok",
-   "how": "curl"
+   "how": "browser"
   },
   "viAct": {
    "mode": "page",
