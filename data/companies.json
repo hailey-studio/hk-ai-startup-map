@@ -1382,7 +1382,7 @@
    "source_date": "2023-03-22"
   },
   "careers_url": "https://www.pantheonlab.ai/career",
-  "hiring": false,
+  "hiring": true,
   "hiring_checked": "2026-11-30",
   "hiring_count": null
  },

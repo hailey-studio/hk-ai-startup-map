@@ -359,15 +359,11 @@
   "Pantheon Lab": {
    "mode": "page",
    "url": "https://www.pantheonlab.ai/career",
-   "hiring": false,
+   "hiring": true,
    "confirmed": "2026-11-30",
    "checked": "2026-11-30",
    "fail_count": 0,
-   "roles": [],
-   "roles_since": "2026-11-30",
-   "status": "needs_review",
-   "how": "browser",
-   "pending_roles": [
+   "roles": [
     "AI Researcher",
     "Frontend Developer (Hong Kong/ Malaysia)",
     "Backend Developer (Hong Kong/ Malaysia)",
@@ -378,7 +374,11 @@
     "Junior AI Developer (STEM Internship)",
     "Generative AI Developer",
     "Gen AI Developer (LLM)"
-   ]
+   ],
+   "roles_since": "2026-11-30",
+   "status": "ok",
+   "how": "browser",
+   "reviewed": "2026-11-30"
   },
   "PipeScan AI": {
    "mode": "page",
@@ -399,13 +399,13 @@
    "confirmed": "2026-11-30",
    "checked": "2026-11-30",
    "fail_count": 0,
-   "roles": [],
-   "roles_since": "2026-11-30",
-   "status": "needs_review",
-   "how": "browser",
-   "pending_roles": [
+   "roles": [
     "Developer Guides"
-   ]
+   ],
+   "roles_since": "2026-11-30",
+   "status": "ok",
+   "how": "browser",
+   "reviewed": "2026-11-30"
   },
   "Qupital": {
    "mode": "page",
@@ -468,13 +468,13 @@
    "confirmed": "2026-11-30",
    "checked": "2026-11-30",
    "fail_count": 0,
-   "roles": [],
-   "roles_since": "2026-11-30",
-   "status": "needs_review",
-   "how": "browser",
-   "pending_roles": [
+   "roles": [
     "Director, Technical and Business Development"
-   ]
+   ],
+   "roles_since": "2026-11-30",
+   "status": "ok",
+   "how": "browser",
+   "reviewed": "2026-11-30"
   },
   "Syngular Technology": {
    "mode": "page",
