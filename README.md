@@ -20,6 +20,7 @@ A GitHub Actions job (`.github/workflows/nightly-hiring.yml`) runs every night a
 - Other careers pages are loaded (with a headless browser when needed) and the job titles on them are compared with the previous night.
 - A status only moves to "hiring" automatically when the company was already confirmed as hiring. New openings at other companies are listed in `data/hiring_review.md` for a person to confirm.
 - A "hiring" status that has not been confirmed for 14 days is no longer shown.
+- When pages need a person to look, the job opens (or updates) a GitHub issue labelled `hiring-review`, and closes it once nothing is left to review.
 
 State lives in `data/hiring.json`. The job commits its changes, so run `git pull` before editing locally.
 

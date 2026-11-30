@@ -4,9 +4,15 @@ on:
   schedule:
     - cron: "0 18 * * *"   # 02:00 Hong Kong time
   workflow_dispatch:
+    inputs:
+      test_issue:
+        description: "Add a fake review item to test the review issue"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: hiring-check
@@ -31,6 +37,7 @@ jobs:
       - name: Check careers pages
         env:
           TZ: Asia/Hong_Kong
+          TEST_REVIEW_ITEM: ${{ inputs.test_issue && '1' || '' }}
         run: python scripts/update_hiring.py
 
       - name: Rebuild site
@@ -50,3 +57,9 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Open, update or close the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Hong_Kong
+        run: python scripts/review_issue.py

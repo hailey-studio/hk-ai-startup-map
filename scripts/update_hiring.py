@@ -120,6 +120,11 @@ def main():
         elif e.get("hiring") and e.get("roles_since") and \
                 (today - datetime.date.fromisoformat(e["roles_since"])).days > STALE_DAYS:
             review.append((name, f"same roles since {e['roles_since']}", e["url"], ""))
+    issue_items = list(review)
+    if os.environ.get("TEST_REVIEW_ITEM"):  # manual test of the review issue; not saved anywhere else
+        issue_items.append(("TEST ITEM", "test run, ignore", "https://example.com", ""))
+    json.dump([{"name": n, "status": s, "url": u, "roles": p} for n, s, u, p in issue_items],
+              open(os.path.join(ROOT, ".hiring_review_items.json"), "w"), ensure_ascii=False, indent=1)
     hiring = sum(1 for e in state["companies"].values() if e.get("hiring") is True)
     lines = [f"## Hiring check {TODAY}", f"{hiring} companies hiring.", ""]
     lines += ["### Changes"] + [f"- {n}: {c} ({h})" for n, c, h in log] + [""] if log else ["No changes.", ""]
