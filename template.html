@@ -124,13 +124,13 @@
     </div>
     <div>
       <h3>Hiring status</h3>
-      <p>"Hiring now" means at least one open role was listed on the company's careers page on the date shown in the footer. Always confirm on the company's own page before applying.</p>
+      <p>"Hiring now" means at least one open role was listed on the company's careers page when it was last checked. Careers pages are checked every night, and the date is shown on each card. A status that has not been confirmed for 14 days is removed. Always confirm on the company's own page before applying.</p>
     </div>
   </section>
 </main>
 
 <footer class="wrap">
-  <span>Last updated __UPDATED__</span>
+  <span>Company data updated __UPDATED__ · Hiring status checked nightly, last check __HIRING_CHECKED__</span>
   <span>Spotted an error? Email <a href="mailto:hailey.qiu@connect.hku.hk">hailey.qiu@connect.hku.hk</a></span>
 </footer>
 
@@ -152,6 +152,17 @@ function fmtDate(d) {
 }
 function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } }
 
+function hiringRow(c) {
+  const when = c.hiring_checked ? ` <span class="src">(checked ${esc(fmtDay(c.hiring_checked))})</span>` : "";
+  if (c.hiring === true) return (c.hiring_count ? `Yes, ${c.hiring_count} open role${c.hiring_count > 1 ? "s" : ""}` : "Yes, roles listed") + when;
+  if (c.hiring === false) return "No open roles listed" + when;
+  return `<span class="na">${c.careers_url ? "Not confirmed" : "No careers page found"}</span>`;
+}
+function fmtDay(d) {
+  const [y, m, day] = String(d).split("-");
+  return `${+day} ${MONTHS[+m - 1]} ${y}`;
+}
+
 function card(c) {
   const f = c.funding;
   const funding = f
@@ -167,7 +178,7 @@ function card(c) {
     </div>
     <p class="desc">${esc(c.description)}</p>
     <div class="tags">${c.sectors.map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</div>
-    <dl><dt>Founded</dt><dd>${founded}</dd><dt>Funding</dt><dd>${funding}</dd></dl>
+    <dl><dt>Founded</dt><dd>${founded}</dd><dt>Funding</dt><dd>${funding}</dd><dt>Hiring</dt><dd>${hiringRow(c)}</dd></dl>
     <div class="links">
       ${c.careers_url ? `<a class="btn primary" href="${esc(c.careers_url)}" target="_blank" rel="noopener">Careers</a>` : ""}
       <a class="btn" href="${esc(c.website)}" target="_blank" rel="noopener">Website</a>

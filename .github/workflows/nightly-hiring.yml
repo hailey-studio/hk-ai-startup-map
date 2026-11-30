@@ -1,0 +1,52 @@
+name: Nightly hiring check
+
+on:
+  schedule:
+    - cron: "0 18 * * *"   # 02:00 Hong Kong time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hiring-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install headless browser for JavaScript careers pages
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Check careers pages
+        env:
+          TZ: Asia/Hong_Kong
+        run: python scripts/update_hiring.py
+
+      - name: Rebuild site
+        env:
+          TZ: Asia/Hong_Kong
+        run: python scripts/build.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hiring.json data/hiring_review.md data/companies.json index.html
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Nightly hiring check $(TZ=Asia/Hong_Kong date +%F)"
+            git pull --rebase
+            git push
+          fi

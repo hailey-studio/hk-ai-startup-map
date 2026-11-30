@@ -14,7 +14,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Aerovision Technology",
@@ -28,7 +30,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.aerovision.com.hk/en/careers/",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AI Sense",
@@ -45,7 +49,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Aifin Technology",
@@ -58,7 +64,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AILA Tech",
@@ -74,7 +82,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AilsynBio",
@@ -91,7 +101,9 @@
    "source_date": "2026-03-24"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AIVI Technologies",
@@ -104,7 +116,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AIVOICE",
@@ -118,7 +132,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "ALGOGENE",
@@ -131,7 +147,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://algogene.com/career",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Alpha AI Technology",
@@ -148,7 +166,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Alpha Vision Technology",
@@ -162,7 +182,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "ANIWARE",
@@ -178,7 +200,9 @@
   },
   "funding": null,
   "careers_url": "https://www.aniware.ltd/",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Articue",
@@ -192,7 +216,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "ArtInSight",
@@ -206,7 +232,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Asiabots",
@@ -220,7 +248,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.asiabots.com/career",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "August Robotics",
@@ -238,7 +268,9 @@
    "source_date": "2026-05-22"
   },
   "careers_url": "https://augustrobotics.com/career",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "AutoML Capital",
@@ -258,7 +290,9 @@
    "source_date": "2022-01-17"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "AutoSafe",
@@ -272,7 +306,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Belun Technology",
@@ -288,7 +324,9 @@
   },
   "funding": null,
   "careers_url": "https://www.beluntech.com/careers",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "C3 Construction Robotics",
@@ -305,7 +343,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Canpanion",
@@ -322,7 +362,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Carnot Innovations",
@@ -343,7 +385,9 @@
    "source_date": "2019-11-14"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "CarryAI",
@@ -357,7 +401,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Castle Technologies",
@@ -373,7 +419,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "ChainSec",
@@ -387,7 +435,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Clearbot",
@@ -405,7 +455,9 @@
    "source_date": "2026-06-08"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Climind",
@@ -418,7 +470,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "CloudNav AI",
@@ -435,7 +489,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "CyanSE Smart Energy Tech",
@@ -449,7 +505,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DAINVI",
@@ -466,7 +524,9 @@
   },
   "funding": null,
   "careers_url": "https://www.dainvi.com/career",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DataLouder",
@@ -479,7 +539,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Datax",
@@ -493,7 +555,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DBinsight.ai",
@@ -507,7 +571,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DBT Technology",
@@ -520,7 +586,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DEEPSITE",
@@ -534,7 +602,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DeepTranslate",
@@ -551,7 +621,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Detect Medical Technology",
@@ -568,7 +640,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "DocPro Limited",
@@ -584,7 +658,9 @@
   },
   "funding": null,
   "careers_url": "https://www.docpro.com/career",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "DRESIO",
@@ -598,7 +674,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Endovision",
@@ -612,7 +690,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "FactoryX",
@@ -629,7 +709,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Fano Labs",
@@ -650,7 +732,9 @@
    "source_date": "2024-05-03"
   },
   "careers_url": "https://fano.ai/careers",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "FCC Analytics",
@@ -664,7 +748,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.fcc-analytics.com",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "FinCatch",
@@ -678,7 +764,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.fincatch.io/about/careers",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "FundPark",
@@ -697,8 +785,10 @@
    "source_url": "https://fintechnews.hk/36089/funding/fundpark-raises-us71m/",
    "source_date": "2025-10-29"
   },
-  "careers_url": null,
-  "hiring": null
+  "careers_url": "https://hire-r1.mokahr.com/social-recruitment/fundpark/100000441#/jobs",
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Gense Technologies",
@@ -712,7 +802,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Great Bay Bio",
@@ -732,7 +824,9 @@
    "source_date": "2024-12-18"
   },
   "careers_url": "https://www.greatbay-bio.com/careers.html",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Green AI Technology",
@@ -749,7 +843,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "GreenPoint",
@@ -763,7 +859,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "GrinBean",
@@ -777,7 +875,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Hong Kong Univisual Intelligent Technology (HKUIT)",
@@ -790,7 +890,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.hkuit.com/joinus",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "hubStudio",
@@ -804,7 +906,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "iGoTech",
@@ -818,7 +922,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://igotech.hk/careers/",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "imBee",
@@ -838,7 +944,9 @@
    "source_date": "2022-10-17"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "iMBrace",
@@ -851,7 +959,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.imbrace.co/careers/",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Impact AI",
@@ -865,7 +975,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Inference Research",
@@ -882,7 +994,9 @@
    "source_date": "2026-02-13"
   },
   "careers_url": "https://infr.com/#join-our-team",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Innocorn Technology",
@@ -896,7 +1010,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "InPark AI",
@@ -909,7 +1025,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Intensel",
@@ -922,7 +1040,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Kodifly",
@@ -943,7 +1063,9 @@
    "source_date": "2024-07-10"
   },
   "careers_url": "https://jobs.ashbyhq.com/kodifly",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": 2
  },
  {
   "name": "Legal Expression",
@@ -959,7 +1081,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Liminal AI",
@@ -973,7 +1097,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Makebell",
@@ -987,7 +1113,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "MattVerse",
@@ -1004,7 +1132,9 @@
   },
   "funding": null,
   "careers_url": "https://www.mattverse.com/careers",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "MediConCen",
@@ -1025,7 +1155,9 @@
    "source_date": "2024-02-07"
   },
   "careers_url": "https://www.mediconcen.com.hk/careers",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Medmind Technology",
@@ -1041,7 +1173,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Metasonia",
@@ -1055,7 +1189,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Midas Analytics",
@@ -1069,7 +1205,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Mirror Caring",
@@ -1083,7 +1221,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Mo-But",
@@ -1097,7 +1237,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "MotoNerv",
@@ -1111,7 +1253,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Mycoach Health",
@@ -1125,7 +1269,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "NeuraEdge",
@@ -1139,7 +1285,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Novelte Robotics",
@@ -1152,7 +1300,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Novo AI",
@@ -1166,7 +1316,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Omnichat",
@@ -1187,7 +1339,9 @@
    "source_date": "2026-10-27"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "PanopticAI",
@@ -1205,7 +1359,9 @@
    "source_date": "2023-01-30"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Pantheon Lab",
@@ -1226,7 +1382,9 @@
    "source_date": "2023-03-22"
   },
   "careers_url": "https://www.pantheonlab.ai/career",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Parami",
@@ -1243,7 +1401,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Philio.ai",
@@ -1257,7 +1417,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "PipeScan AI",
@@ -1271,7 +1433,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://pipescanai.com/company/careers/",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Planto",
@@ -1287,7 +1451,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Pubrio",
@@ -1301,7 +1467,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://docs.pubrio.com/en/resources/careers",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Qupital",
@@ -1321,7 +1489,9 @@
    "source_date": "2026-09-14"
   },
   "careers_url": "https://qupital.com/careers/",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "RaSpect Intelligence Inspection",
@@ -1338,7 +1508,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "READily",
@@ -1352,7 +1524,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "ReMobility",
@@ -1366,7 +1540,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.remobility.net/hiring",
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Rice Robotics",
@@ -1386,7 +1562,9 @@
    "source_date": "2023-07-17"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Risk Steward",
@@ -1399,7 +1577,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Robocore",
@@ -1417,7 +1597,9 @@
    "source_date": "2025-08-20"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Robotics Cats",
@@ -1435,7 +1617,9 @@
    "source_date": "2020-07-07"
   },
   "careers_url": "https://roboticscats.com/careers/",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Rody",
@@ -1449,7 +1633,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "SCOUTY AI",
@@ -1463,7 +1649,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": false
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "SenseAI",
@@ -1477,7 +1665,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Sharpsight",
@@ -1491,7 +1681,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "SketchMath",
@@ -1505,7 +1697,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "SMAQ",
@@ -1519,7 +1713,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "SmartCare",
@@ -1533,7 +1729,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://www.smartcare.hk/join-us.html",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "SOTA Robotics",
@@ -1550,7 +1748,9 @@
   },
   "funding": null,
   "careers_url": "https://sotarobotics.com/careers",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Stellerus Tech",
@@ -1566,7 +1766,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Syngular Technology",
@@ -1583,7 +1785,9 @@
   },
   "funding": null,
   "careers_url": "https://www.syngular.com.hk/careers",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "ThinkCol",
@@ -1600,7 +1804,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Turtle Learn",
@@ -1614,7 +1820,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://turtlelearn.com/career",
-  "hiring": null
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Una",
@@ -1631,7 +1839,9 @@
   },
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Varadise",
@@ -1651,7 +1861,9 @@
    "source_date": "2025-01-10"
   },
   "careers_url": "https://varadise.ai/en/work-with-us",
-  "hiring": false
+  "hiring": false,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "viAct",
@@ -1671,8 +1883,10 @@
    "source_url": "https://www.wamda.com/2025/05/viact-raises-7-3-million-accelerate-mena-expansion",
    "source_date": "2025-05-22"
   },
-  "careers_url": null,
-  "hiring": null
+  "careers_url": "https://www.viact.ai/join-us",
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "VinoBuzz",
@@ -1693,7 +1907,9 @@
    "source_date": "2026-04-15"
   },
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Votee AI",
@@ -1707,7 +1923,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  },
  {
   "name": "Weitu AI",
@@ -1724,7 +1942,9 @@
   },
   "funding": null,
   "careers_url": "https://weitu.ai/en/join-us",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "WiseLaw",
@@ -1740,7 +1960,9 @@
   },
   "funding": null,
   "careers_url": "https://www.wiselawai.com/en/about/careers",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "Wizpresso",
@@ -1754,7 +1976,9 @@
   "founded_source": null,
   "funding": null,
   "careers_url": "https://wizpresso.careers-page.com/",
-  "hiring": true
+  "hiring": true,
+  "hiring_checked": "2026-11-30",
+  "hiring_count": null
  },
  {
   "name": "ZWING Innovation",
@@ -1767,6 +1991,8 @@
   "founded_source": null,
   "funding": null,
   "careers_url": null,
-  "hiring": null
+  "hiring": null,
+  "hiring_checked": null,
+  "hiring_count": null
  }
 ]
