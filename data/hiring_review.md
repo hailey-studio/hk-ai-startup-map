@@ -1,9 +1,7 @@
-## Hiring check 2026-11-30
+## Hiring check 2026-12-01
 21 companies hiring.
 
 ### Changes
-- DAINVI: unreachable (error: Page.inner_text: Timeout 30000ms exceeded.
-Call log:
-  - waiting for loca)
+- DAINVI: (None, 'unreachable') -> (None, 'ok') (curl)
 
 Nothing to review.
