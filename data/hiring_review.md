@@ -1,7 +1,8 @@
-## Hiring check 2026-12-01
+## Hiring check 2026-12-02
 21 companies hiring.
 
 ### Changes
-- DAINVI: (None, 'unreachable') -> (None, 'ok') (curl)
+- ReMobility: (None, 'ok') -> (None, 'needs_review') (browser)
 
-Nothing to review.
+### Needs a person to look
+- ReMobility: needs_review https://www.remobility.net/hiring ['Jobs - Research Intern (Dec 2026 - Jan 2027)']
