@@ -1,8 +1,7 @@
-## Hiring check 2026-12-02
+## Hiring check 2026-12-04
 21 companies hiring.
 
-### Changes
-- ReMobility: (None, 'ok') -> (None, 'needs_review') (browser)
+No changes.
 
 ### Needs a person to look
 - ReMobility: needs_review https://www.remobility.net/hiring ['Jobs - Research Intern (Dec 2026 - Jan 2027)']
