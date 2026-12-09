@@ -1,7 +1,7 @@
 {
  "meta": {
   "baseline": "2026-11-30",
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-09",
   "note": "Statuses verified by hand on baseline date; see scripts/update_hiring.py for nightly rules."
  },
  "companies": {
@@ -10,7 +10,7 @@
    "url": "https://www.aerovision.com.hk/en/careers/",
    "hiring": null,
    "note": "Only posting closed 31 Mar 2025",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Mechanical Engineer",
@@ -25,8 +25,8 @@
    "mode": "page",
    "url": "https://algogene.com/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Blockchain Developer Intern",
@@ -45,7 +45,7 @@
    "url": "https://www.aniware.ltd/",
    "hiring": null,
    "note": "Roles undated, site footer 2024",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Customer Success Specialist",
@@ -66,8 +66,8 @@
    "mode": "page",
    "url": "https://www.asiabots.com/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Full Stack Developer",
@@ -85,8 +85,8 @@
    "mode": "page",
    "url": "https://augustrobotics.com/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Robotics Field Technician",
@@ -106,7 +106,7 @@
    "url": "https://www.beluntech.com/careers",
    "hiring": null,
    "note": "Postings dated 2024 to mid 2025",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Business Development Consultant (Singapore)",
@@ -127,7 +127,7 @@
    "url": "https://www.dainvi.com/career",
    "hiring": null,
    "note": "Careers page shows alumni stories, not openings",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "AI Project Executive",
@@ -146,8 +146,8 @@
    "mode": "page",
    "url": "https://www.docpro.com/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Legal Contributor"
@@ -160,8 +160,8 @@
    "mode": "page",
    "url": "https://fano.ai/careers",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Business Analyst",
@@ -178,7 +178,7 @@
    "url": "https://www.fcc-analytics.com",
    "hiring": null,
    "note": "Roles undated, site footer 2022",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "D&B Executive Event Series",
@@ -196,8 +196,8 @@
    "mode": "page",
    "url": "https://www.fincatch.io/about/careers",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -208,9 +208,9 @@
    "mode": "page",
    "url": "https://hire-r1.mokahr.com/social-recruitment/fundpark/100000441#/jobs",
    "hiring": true,
-   "confirmed": "2026-12-08",
+   "confirmed": "2026-12-09",
    "render": true,
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "status": "ok",
    "fail_count": 0,
    "roles": [
@@ -243,7 +243,7 @@
    "url": "https://www.greatbay-bio.com/careers.html",
    "hiring": null,
    "note": "Job list empty when checked",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -254,8 +254,8 @@
    "mode": "page",
    "url": "https://www.hkuit.com/joinus",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Project Manager",
@@ -271,8 +271,8 @@
    "mode": "page",
    "url": "https://igotech.hk/careers/",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Electronics Engineer",
@@ -292,8 +292,8 @@
    "mode": "page",
    "url": "https://www.imbrace.co/careers/",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Product Marketing Manager (Hong Kong or Remote)"
@@ -307,7 +307,7 @@
    "url": "https://infr.com/#join-our-team",
    "hiring": null,
    "note": "Join section names no roles",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -318,8 +318,8 @@
    "mode": "api",
    "url": "https://jobs.ashbyhq.com/kodifly",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Graduate Program 2027 - Hong Kong (Hong Kong)",
@@ -334,8 +334,8 @@
    "mode": "page",
    "url": "https://www.mattverse.com/careers",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "SALES/MARKETING DIRECTOR/MANAGER",
@@ -350,8 +350,8 @@
    "mode": "page",
    "url": "https://www.mediconcen.com.hk/careers",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Business Development Manager",
@@ -365,8 +365,8 @@
    "mode": "page",
    "url": "https://www.pantheonlab.ai/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "AI Researcher",
@@ -389,8 +389,8 @@
    "mode": "page",
    "url": "https://pipescanai.com/company/careers/",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -401,8 +401,8 @@
    "mode": "page",
    "url": "https://docs.pubrio.com/en/resources/careers",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Developer Guides"
@@ -416,8 +416,8 @@
    "mode": "page",
    "url": "https://qupital.com/careers/",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Credit Analyst"
@@ -431,7 +431,7 @@
    "url": "https://www.remobility.net/hiring",
    "hiring": null,
    "note": "Posting dated Nov 2023",
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Jobs - Research Assistant"
@@ -447,8 +447,8 @@
    "mode": "page",
    "url": "https://roboticscats.com/careers/",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Application Developer (iOS/Android)"
@@ -461,8 +461,8 @@
    "mode": "page",
    "url": "https://www.smartcare.hk/join-us.html",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -473,8 +473,8 @@
    "mode": "page",
    "url": "https://sotarobotics.com/careers",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "Director, Technical and Business Development"
@@ -488,8 +488,8 @@
    "mode": "page",
    "url": "https://www.syngular.com.hk/careers",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "AI Engineer",
@@ -504,8 +504,8 @@
    "mode": "page",
    "url": "https://turtlelearn.com/career",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "兼職中文老師 · 教學助理 · 幼稚園 · 小學 · 中學",
@@ -520,8 +520,8 @@
    "mode": "page",
    "url": "https://varadise.ai/en/work-with-us",
    "hiring": false,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [],
    "roles_since": "2026-11-30",
@@ -532,13 +532,14 @@
    "mode": "page",
    "url": "https://www.viact.ai/join-us",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
-    "FULL STACK DEVELOPER"
+    "FULL STACK DEVELOPER",
+    "ARCHITECT"
    ],
-   "roles_since": "2026-12-06",
+   "roles_since": "2026-12-09",
    "status": "ok",
    "how": "browser"
   },
@@ -546,8 +547,8 @@
    "mode": "page",
    "url": "https://weitu.ai/en/join-us",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "App Developer Engineer",
@@ -567,8 +568,8 @@
    "mode": "page",
    "url": "https://www.wiselawai.com/en/about/careers",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "AI Engineer",
@@ -583,8 +584,8 @@
    "mode": "page",
    "url": "https://wizpresso.careers-page.com/",
    "hiring": true,
-   "confirmed": "2026-12-08",
-   "checked": "2026-12-08",
+   "confirmed": "2026-12-09",
+   "checked": "2026-12-09",
    "fail_count": 0,
    "roles": [
     "DevOps and Site Reliability Engineer",
