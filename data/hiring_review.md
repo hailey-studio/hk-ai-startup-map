@@ -1,8 +1,7 @@
-## Hiring check 2026-12-27
+## Hiring check 2026-12-28
 20 companies hiring.
 
-### Changes
-- FundPark: (None, 'ok') -> (None, 'needs_review') (browser)
+No changes.
 
 ### Needs a person to look
 - Belun Technology: needs_review https://www.beluntech.com/careers ['Business Development Consultant (Singapore)', 'Data Science, Post-doc (Hong Kong)', 'Data Science and Biomedical Engineering, Intern (Hong Kong)', 'Testing Engineer, Summer Intern (Hong Kong)', 'Embedded System Engineer, Senior (Hong Kong)', 'Biomedical Engineer, Senior (Hong Kong)', 'Backend Developer (Taiwan)', 'Customer Service Officer (Hong Kong)']
