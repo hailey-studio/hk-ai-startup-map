@@ -1,4 +1,4 @@
-## Hiring check 2026-12-29
+## Hiring check 2026-12-30
 20 companies hiring.
 
 No changes.
