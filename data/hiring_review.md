@@ -1,4 +1,4 @@
-## Hiring check 2027-01-01
+## Hiring check 2027-01-02
 20 companies hiring.
 
 ### Changes
